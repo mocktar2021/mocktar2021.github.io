@@ -38,11 +38,39 @@
         <article class="card project-card"><span class="project-label">Published npm package</span><h3>eslint-config-vibe-safe</h3><p>ESLint rules for the authorization and configuration mistakes AI coding assistants make in Next.js and Supabase code: sessions read from an unverified cookie, configuration read straight from the environment, strings executed as code. Zero dependencies. Every rule is tested twice, once by writing the defect and failing if the rule stays silent, once by writing the defensible version and failing if it fires. 46 tests across two operating systems, two Node versions and two ESLint majors.</p><div class="tags"><span class="tag">ESLint</span><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Static Analysis</span></div><div class="card-actions" style="display:flex;flex-wrap:wrap;gap:12px"><a class="button small" href="https://github.com/mocktar-technologies/eslint-config-vibe-safe" target="_blank" rel="noopener">View repository</a><a class="button small secondary" href="https://www.npmjs.com/package/eslint-config-vibe-safe" target="_blank" rel="noopener">View on npm</a></div></article>
       </div>
     </div></section>
-    <section class="section alt"><div class="shell">
-      <div class="section-head"><p class="eyebrow">Infrastructure as code</p><h2>Terraform modules</h2><p>Public modules and reference code for Azure and AWS.</p></div>
-      <div class="grid-2">
-        <article class="card project-card"><span class="project-label">Public Terraform modules</span><h3>Azure Data Factory and Flexible Server</h3><p>Two Terraform modules for provisioning Azure Data Factory and flexible database servers for MySQL and PostgreSQL.</p><div class="tags"><span class="tag">Terraform</span><span class="tag">Azure</span></div><div class="card-actions" style="display:flex;flex-wrap:wrap;gap:12px"><a class="button small" href="https://github.com/mocktar2021/terraform-azurerm-data-factory" target="_blank" rel="noopener">Data Factory repository</a><a class="button small secondary" href="https://github.com/mocktar2021/terraform-azurerm-mysql-postgres-flexible-server" target="_blank" rel="noopener">Flexible Server repository</a></div></article>
-        <article class="card project-card"><span class="project-label">Independent Terraform module</span><h3>AWS S3 bucket module</h3><p>A Terraform module I wrote for configuring Amazon S3 buckets, with usage examples and automated validation. Released under the MIT license.</p><div class="tags"><span class="tag">Terraform</span><span class="tag">AWS</span><span class="tag">Amazon S3</span></div><div class="card-actions" style="display:flex;flex-wrap:wrap;gap:12px"><a class="button small" href="https://github.com/mocktar2021/terraform-aws-s3-bucket" target="_blank" rel="noopener">View repository</a><a class="button small secondary" href="https://github.com/mocktar2021/terraform-aws-s3-bucket/blob/main/LICENSE" target="_blank" rel="noopener">License</a></div></article>
+    <section class="section alt" id="terraform-modules" aria-labelledby="terraform-heading"><div class="shell">
+      <div class="section-head"><p class="eyebrow">Infrastructure as code</p><h2 id="terraform-heading">Terraform module library</h2><p>Five public modules for AWS storage, Azure data and databases, and Azure monitoring.</p></div>
+      <div class="grid-3">
+        <article class="card project-card">
+          <span class="project-label">AWS</span>
+          <h3>Amazon S3 Bucket</h3>
+          <p>Configure bucket encryption, versioning, lifecycle rules, replication, and public access controls.</p>
+          <div class="card-actions"><a class="button small" href="https://github.com/mocktar2021/terraform-aws-s3-bucket" target="_blank" rel="noopener" aria-label="View the Amazon S3 Bucket repository on GitHub">View repository</a></div>
+        </article>
+        <article class="card project-card">
+          <span class="project-label">Azure</span>
+          <h3>Azure Data Factory</h3>
+          <p>Provision Data Factory with optional integration runtimes, pipelines, linked services, and private endpoints.</p>
+          <div class="card-actions"><a class="button small" href="https://github.com/mocktar2021/terraform-azurerm-data-factory" target="_blank" rel="noopener" aria-label="View the Azure Data Factory repository on GitHub">View repository</a></div>
+        </article>
+        <article class="card project-card">
+          <span class="project-label">Azure</span>
+          <h3>Azure SQL Server and Database</h3>
+          <p>Provision an Azure SQL logical server and databases, with options for failover, private networking, and auditing.</p>
+          <div class="card-actions"><a class="button small" href="https://github.com/mocktar2021/terraform-azurerm-mssql-database-server" target="_blank" rel="noopener" aria-label="View the Azure SQL Server and Database repository on GitHub">View repository</a></div>
+        </article>
+        <article class="card project-card">
+          <span class="project-label">Azure</span>
+          <h3>MySQL and PostgreSQL Flexible Server</h3>
+          <p>Deploy either Azure managed database engine, with options for replicas, private endpoints, and diagnostics.</p>
+          <div class="card-actions"><a class="button small" href="https://github.com/mocktar2021/terraform-azurerm-mysql-postgres-flexible-server" target="_blank" rel="noopener" aria-label="View the MySQL and PostgreSQL Flexible Server repository on GitHub">View repository</a></div>
+        </article>
+        <article class="card project-card">
+          <span class="project-label">Azure</span>
+          <h3>Azure Log Analytics Workspace</h3>
+          <p>Create a workspace for Azure Monitor logs, with configurable retention and optional diagnostic settings.</p>
+          <div class="card-actions"><a class="button small" href="https://github.com/mocktar2021/terraform-azurerm-log-analytics-workspace" target="_blank" rel="noopener" aria-label="View the Azure Log Analytics Workspace repository on GitHub">View repository</a></div>
+        </article>
       </div>
     </div></section>
   </main>
